@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS CLOUD CLUB</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- NAVIGATION WITH SOCIAL ICONS -->
+    <div id="nav">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+        <h4><a href="index.html" class="nav-link active">HOME</a></h4>
+        <h4><a href="events.html" class="nav-link">EVENTS</a></h4>
+        <h4><a href="teams.html" class="nav-link">TEAMS</a></h4>
+        <h4><a href="gallery.html" class="nav-link">GALLERY</a></h4>
+        <h4><a href="contact.html" class="nav-link">CONTACT</a></h4>
+        <h4><a href="join-community.html" class="nav-link">JOIN COMMUNITY</a></h4>
+        
+        <!-- Social Icons in Navigation -->
+        <div class="nav-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank" class="social-nav-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="social-nav-icon">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="events.html">EVENTS</a>
+        <a href="teams.html">TEAMS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+       <a href="join-community.html">JOIN COMMUNITY</a>
+        
+        <!-- Mobile Social Icons -->
+        <div class="mobile-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://instagram.com/awscloudclub" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://meetup.com/awscloudclub" target="_blank"><i class="fab fa-meetup"></i> Meetup</a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </div>
+
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+    
+    <video autoplay loop muted playsinline>
+        <source src="images/videos.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <div id="main">
+        <div id="page1">
+            <h1>AWS CLOUD CLUB</h1>
+            <h2>Amity Institute of Technology</h2>
+            <h3>Bengaluru, Karnataka, India</h3>
+            <p>Welcome to the AWS Cloud Club at Amity Institute of Technology, Bengaluru. We invite you to join our community to delve into the dynamic world of cloud computing. This club offers a platform to expand your knowledge, refine your technical skills, and network with a community of passionate and like-minded individuals. We look forward to exploring the future of technology with you.</p>
+        </div>
+        
+        <div id="page2">
+            <div id="scroller">
+                <div id="scroller-in">
+                     <h4>HOME</h4>
+                     <h4>EVENTS</h4>
+                     <h4>TEAMS</h4>
+                     <h4>GALLERY</h4>
+                     <h4>CONTACT</h4>
+                </div>
+                <div id="scroller-in">
+                     <h4>HOME</h4>
+                     <h4>EVENTS</h4>
+                     <h4>TEAMS</h4>
+                     <h4>GALLERY</h4>
+                     <h4>CONTACT</h4>
+                </div>
+            </div>
+            
+            <div id="about-us">
+                <img src="images/cloud club logo.jpg" alt="Cloud Club Logo">
+                <div id="about-us-in">
+                    <h3>About Us</h3>
+                    <p>The AWS Cloud Club is a student-led organization at Amity Institute of Technology, Bengaluru, dedicated to exploring the vast opportunities in cloud computing. Our mission is to foster a community of learners and innovators who are passionate about leveraging cloud technologies to solve real-world problems. Through workshops, seminars, and collaborative projects, we aim to equip our members with the skills and knowledge needed to thrive in the ever-evolving tech landscape.</p>
+                </div>
+                <img src="images/cloud club logo.jpg" alt="Cloud Club Logo">
+            </div>
+            
+            <div id="cards-container">
+                <div class="card" id="card1">
+                    <div class="overlay">
+                        <h4>Past Events</h4>
+                        <p>Explore our successful workshops, seminars, and community gatherings that have enriched our members' cloud computing journey.</p>
+                    </div>
+                </div>
+                <div class="card" id="card2">
+                    <div class="overlay">
+                        <h4>Upcoming Events</h4>
+                        <p>Join our exciting upcoming workshops, certification bootcamps, and networking events designed to advance your skills.</p>
+                    </div>
+                </div>
+                <div class="card" id="card3">
+                    <div class="overlay">
+                        <h4>Global Network</h4>
+                        <p>Connect with AWS professionals and students worldwide through our global cloud computing community.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="green-div">
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+                <h4>"The best way to predict the future is to create it." - Peter Drucker</h4>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="" class="rotate-image">
+            </div>
+        </div>
+        
+        <div id="page3">
+            <p>The AWS Cloud Club is a vibrant community of cloud enthusiasts dedicated to exploring the latest trends and technologies in cloud computing. Our members benefit from hands-on workshops, expert talks, and collaborative projects that enhance their skills and knowledge.</p>
+            <img id="colon1" src="images/unnamed__1_-removebg-preview - Copy.png" alt="">
+            <img id="colon2" src="images/unnamed__1_-removebg-preview.png" alt="">
+        </div>
+        
+        <div id="page4">
+            <h1>WHAT ARE YOU WAITING FOR?</h1>
+            <div class="elem">
+                <h2>CONTACT US</h2>
+                <img src="images/download.jpg" alt="Cloud Club Logo">
+            </div>
+            <div class="elem">
+                <h2>EVENTS</h2>
+                <img src="images/download.jpg" alt="Cloud Club Logo">
+            </div>
+            <div class="elem">
+                <h2>TEAMS</h2>
+                <img src="images/download.jpg" alt="Cloud Club Logo">
+            </div>
+        </div>
+    </div>
+    
+    <!-- FOOTER WITH SOCIAL ICONS -->
+    <div id="footer">
+    <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+    <div id="f1">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+    </div>
+    <div id="f2">
+        <div class="footer-nav-links">
+            <a href="index.html" class="footer-nav-link">HOME</a>
+            <a href="events.html" class="footer-nav-link">EVENTS</a>
+            <a href="teams.html" class="footer-nav-link">TEAMS</a>
+        </div>
+    </div>
+    <div id="f3">
+        <div class="footer-nav-links">
+            <a href="gallery.html" class="footer-nav-link">GALLERY</a>
+            <a href="contact.html" class="footer-nav-link">CONTACT</a>
+            <a href="join-community.html" class="footer-nav-link">JOIN COMMUNITY</a>
+        </div>
+    </div>
+    <div id="f4">
+        <h4>AWS Cloud Club</h4>
+        <h4>Amity Institute of Technology</h4>
+        <h4>Bengaluru, Karnataka</h4>
+    </div>
+    <div id="f5">
+        <div class="footer-social-icons-new">
+            <a href="https://wa.me/918023456789" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub?igsh=MTV4ajdxZHliZ2ljaw==" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

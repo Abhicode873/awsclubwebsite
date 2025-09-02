@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Club - Events</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <div id="nav">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+        <h4><a href="index.html" class="nav-link">HOME</a></h4>
+        <h4><a href="events.html" class="nav-link active">EVENTS</a></h4>
+        <h4><a href="teams.html" class="nav-link">TEAMS</a></h4>
+        <h4><a href="gallery.html" class="nav-link">GALLERY</a></h4>
+        <h4><a href="contact.html" class="nav-link">CONTACT</a></h4>
+        <h4><a href="join-community.html" class="nav-link">JOIN COMMUNITY</a></h4>
+        
+        <div class="nav-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank" class="social-nav-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://meetup.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="events.html">EVENTS</a>
+        <a href="teams.html">TEAMS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="join-community.html">JOIN COMMUNITY</a>
+        
+        <div class="mobile-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://instagram.com/awscloudclub" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://meetup.com/awscloudclub" target="_blank"><i class="fab fa-meetup"></i> Meetup</a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <div class="page-header">
+            <h1>UPCOMING EVENTS</h1>
+            <p>Join our exciting workshops, seminars, and networking events designed to enhance your cloud computing skills.</p>
+        </div>
+        
+        <div class="events-container">
+            <!-- Event 1 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">DEC</span>
+                    <span class="day">15</span>
+                </div>
+                <div class="event-content">
+                    <h3>AWS Fundamentals Workshop</h3>
+                    <p class="event-time">🕒 2:00 PM - 5:00 PM</p>
+                    <p class="event-location">📍 Tech Lab, Block A</p>
+                    <p class="event-description">Learn the basics of AWS cloud services including EC2, S3, and Lambda. Perfect for beginners who want to start their cloud journey!</p>
+                    <div class="event-tags">
+                        <span class="tag">Workshop</span>
+                        <span class="tag">Beginner</span>
+                        <span class="tag">Hands-on</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">DEC</span>
+                    <span class="day">22</span>
+                </div>
+                <div class="event-content">
+                    <h3>Cloud Security Best Practices</h3>
+                    <p class="event-time">🕒 3:00 PM - 6:00 PM</p>
+                    <p class="event-location">📍 Main Auditorium</p>
+                    <p class="event-description">Deep dive into securing your cloud infrastructure with industry experts. Learn about IAM, VPC security, and compliance frameworks.</p>
+                    <div class="event-tags">
+                        <span class="tag">Seminar</span>
+                        <span class="tag">Security</span>
+                        <span class="tag">Advanced</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">JAN</span>
+                    <span class="day">05</span>
+                </div>
+                <div class="event-content">
+                    <h3>DevOps with AWS</h3>
+                    <p class="event-time">🕒 1:00 PM - 4:00 PM</p>
+                    <p class="event-location">📍 Computer Lab 2</p>
+                    <p class="event-description">Explore CI/CD pipelines using AWS CodePipeline, CodeCommit, and CodeDeploy. Build automated deployment workflows.</p>
+                    <div class="event-tags">
+                        <span class="tag">Workshop</span>
+                        <span class="tag">DevOps</span>
+                        <span class="tag">Intermediate</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">JAN</span>
+                    <span class="day">12</span>
+                </div>
+                <div class="event-content">
+                    <h3>Machine Learning on AWS</h3>
+                    <p class="event-time">🕒 10:00 AM - 1:00 PM</p>
+                    <p class="event-location">📍 AI Lab</p>
+                    <p class="event-description">Learn to build and deploy ML models using Amazon SageMaker and related services. Hands-on experience with real datasets.</p>
+                    <div class="event-tags">
+                        <span class="tag">Workshop</span>
+                        <span class="tag">ML/AI</span>
+                        <span class="tag">Advanced</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 5 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">JAN</span>
+                    <span class="day">19</span>
+                </div>
+                <div class="event-content">
+                    <h3>AWS Certification Bootcamp</h3>
+                    <p class="event-time">🕒 9:00 AM - 5:00 PM</p>
+                    <p class="event-location">📍 Conference Hall</p>
+                    <p class="event-description">Intensive preparation for AWS Cloud Practitioner certification exam. Includes practice tests and study materials.</p>
+                    <div class="event-tags">
+                        <span class="tag">Bootcamp</span>
+                        <span class="tag">Certification</span>
+                        <span class="tag">All Levels</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 6 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">JAN</span>
+                    <span class="day">26</span>
+                </div>
+                <div class="event-content">
+                    <h3>Cloud Architecture Design Session</h3>
+                    <p class="event-time">🕒 2:00 PM - 5:00 PM</p>
+                    <p class="event-location">📍 Design Studio</p>
+                    <p class="event-description">Interactive session on designing scalable and resilient cloud architectures. Work on real-world case studies.</p>
+                    <div class="event-tags">
+                        <span class="tag">Design</span>
+                        <span class="tag">Architecture</span>
+                        <span class="tag">Interactive</span>
+                    </div>
+                    <button class="register-btn">Register Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- FOOTER WITH SOCIAL ICONS -->
+    <div id="footer">
+    <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+    <div id="f1">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+    </div>
+    <div id="f2">
+        <div class="footer-nav-links">
+            <a href="index.html" class="footer-nav-link">HOME</a>
+            <a href="events.html" class="footer-nav-link">EVENTS</a>
+            <a href="teams.html" class="footer-nav-link">TEAMS</a>
+        </div>
+    </div>
+    <div id="f3">
+        <div class="footer-nav-links">
+            <a href="gallery.html" class="footer-nav-link">GALLERY</a>
+            <a href="contact.html" class="footer-nav-link">CONTACT</a>
+            <a href="join-community.html" class="footer-nav-link">JOIN COMMUNITY</a>
+        </div>
+    </div>
+    <div id="f4">
+        <h4>AWS Cloud Club</h4>
+        <h4>Amity Institute of Technology</h4>
+        <h4>Bengaluru, Karnataka</h4>
+    </div>
+    <div id="f5">
+        <div class="footer-social-icons-new">
+            <a href="https://wa.me/918023456789" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub?igsh=MTV4ajdxZHliZ2ljaw==" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Club - Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <div id="nav">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+        <h4><a href="index.html" class="nav-link">HOME</a></h4>
+        <h4><a href="events.html" class="nav-link">EVENTS</a></h4>
+        <h4><a href="teams.html" class="nav-link">TEAMS</a></h4>
+        <h4><a href="gallery.html" class="nav-link">GALLERY</a></h4>
+        <h4><a href="contact.html" class="nav-link active">CONTACT</a></h4>
+        <h4><a href="join-community.html" class="nav-link">JOIN COMMUNITY</a></h4>
+        
+        <div class="nav-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank" class="social-nav-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://meetup.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="events.html">EVENTS</a>
+        <a href="teams.html">TEAMS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="join-community.html">JOIN COMMUNITY</a>
+        
+        <div class="mobile-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://instagram.com/awscloudclub" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://meetup.com/awscloudclub" target="_blank"><i class="fab fa-meetup"></i> Meetup</a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <div class="page-header">
+            <h1>CONTACT US</h1>
+            <p>Get in touch with us for any queries or to join our cloud computing community.</p>
+        </div>
+        
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2 style="text-align: center; color: #8452DB; margin-bottom: 30px; font-size: 28px;">Send us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-id">Student ID</label>
+                        <input type="text" id="student-id" name="student-id" placeholder="For Amity students">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="membership">Club Membership</option>
+                            <option value="events">Event Information</option>
+                            <option value="workshop">Workshop Registration</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div style="max-width: 1000px; margin: 60px auto 0; padding: 0 20px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: 15px;">📧</div>
+                    <h3 style="color: #8452DB; margin-bottom: 10px;">Email</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">awscloudclub@amity.edu</p>
+                    <p style="color: rgba(255, 255, 255, 0.8);">info.awsclub@amity.edu</p>
+                </div>
+
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: 15px;">📞</div>
+                    <h3 style="color: #8452DB; margin-bottom: 10px;">Phone</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">+91 80 2345 6789</p>
+                    <p style="color: rgba(255, 255, 255, 0.8);">+91 80 2345 6790</p>
+                </div>
+
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: 15px;">📍</div>
+                    <h3 style="color: #8452DB; margin-bottom: 10px;">Address</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">Amity Institute of Technology</p>
+                    <p style="color: rgba(255, 255, 255, 0.8);">Bengaluru, Karnataka, India</p>
+                </div>
+
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: 15px;">🕒</div>
+                    <h3 style="color: #8452DB; margin-bottom: 10px;">Club Hours</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">Mon-Fri: 2:00 PM - 6:00 PM</p>
+                    <p style="color: rgba(255, 255, 255, 0.8);">Saturday: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- FOOTER WITH SOCIAL ICONS -->
+    <div id="footer">
+    <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+    <div id="f1">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+    </div>
+    <div id="f2">
+        <div class="footer-nav-links">
+            <a href="index.html" class="footer-nav-link">HOME</a>
+            <a href="events.html" class="footer-nav-link">EVENTS</a>
+            <a href="teams.html" class="footer-nav-link">TEAMS</a>
+        </div>
+    </div>
+    <div id="f3">
+        <div class="footer-nav-links">
+            <a href="gallery.html" class="footer-nav-link">GALLERY</a>
+            <a href="contact.html" class="footer-nav-link">CONTACT</a>
+            <a href="join-community.html" class="footer-nav-link">JOIN COMMUNITY</a>
+        </div>
+    </div>
+    <div id="f4">
+        <h4>AWS Cloud Club</h4>
+        <h4>Amity Institute of Technology</h4>
+        <h4>Bengaluru, Karnataka</h4>
+    </div>
+    <div id="f5">
+        <div class="footer-social-icons-new">
+            <a href="https://wa.me/918023456789" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub?igsh=MTV4ajdxZHliZ2ljaw==" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

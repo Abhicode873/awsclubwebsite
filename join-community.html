@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Club - Join Community</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <div id="nav">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+        <h4><a href="index.html" class="nav-link">HOME</a></h4>
+        <h4><a href="events.html" class="nav-link">EVENTS</a></h4>
+        <h4><a href="teams.html" class="nav-link">TEAMS</a></h4>
+        <h4><a href="gallery.html" class="nav-link">GALLERY</a></h4>
+        <h4><a href="contact.html" class="nav-link">CONTACT</a></h4>
+        <h4><a href="join-community.html" class="nav-link active">JOIN COMMUNITY</a></h4>
+        
+        <div class="nav-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank" class="social-nav-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://meetup.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="events.html">EVENTS</a>
+        <a href="teams.html">TEAMS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="join-community.html">JOIN COMMUNITY</a>
+        
+        <div class="mobile-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://instagram.com/awscloudclub" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://meetup.com/awscloudclub" target="_blank"><i class="fab fa-meetup"></i> Meetup</a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <div class="page-header">
+            <h1>JOIN OUR COMMUNITY</h1>
+            <p>Become part of a vibrant community of cloud enthusiasts and accelerate your cloud computing journey.</p>
+        </div>
+        
+        <!-- Benefits Section -->
+        <div style="max-width: 1200px; margin: 0 auto 60px; padding: 0 20px;">
+            <h2 style="font-size: 36px; color: #8452DB; text-align: center; margin-bottom: 40px; font-weight: 800;">Why Join AWS Cloud Club?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">🎓</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Learn from Experts</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Access to industry professionals and AWS-certified instructors who share real-world insights.</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">🔗</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Network & Connect</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Build meaningful connections with like-minded peers and industry professionals.</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">📜</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Certification Support</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Preparation materials and guidance for AWS certification exams.</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">💼</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Career Opportunities</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Access to internships, job opportunities, and career guidance in cloud computing.</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">🛠️</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Hands-on Projects</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Work on real-world cloud projects and build an impressive portfolio.</p>
+                </div>
+                
+                <div style="background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 30px; text-align: center; transition: transform 0.3s ease;">
+                    <div style="font-size: 48px; margin-bottom: 20px;">🎯</div>
+                    <h3 style="color: #8452DB; margin-bottom: 15px; font-size: 20px;">Exclusive Events</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6;">Priority access to workshops, seminars, and AWS community events.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Membership Form -->
+        <div class="membership-form-container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2 style="font-size: 36px; color: #8452DB; margin-bottom: 10px;">Membership Registration</h2>
+                <p style="font-size: 18px; color: rgba(255, 255, 255, 0.8);">Fill out the form below to join our community</p>
+            </div>
+            
+            <form id="membershipForm" class="membership-form">
+                <!-- Personal Information -->
+                <div style="margin-bottom: 40px; padding-bottom: 30px; border-bottom: 1px solid rgba(132, 82, 219, 0.3);">
+                    <h3 style="font-size: 24px; color: #8452DB; margin-bottom: 20px;">Personal Information</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Information -->
+                <div style="margin-bottom: 40px; padding-bottom: 30px; border-bottom: 1px solid rgba(132, 82, 219, 0.3);">
+                    <h3 style="font-size: 24px; color: #8452DB; margin-bottom: 20px;">Academic Information</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="studentId">Student ID *</label>
+                            <input type="text" id="studentId" name="studentId" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Program/Course *</label>
+                            <select id="program" name="program" required>
+                                <option value="">Select your program</option>
+                                <option value="btech-cse">B.Tech Computer Science</option>
+                                <option value="btech-it">B.Tech Information Technology</option>
+                                <option value="btech-ece">B.Tech Electronics & Communication</option>
+                                <option value="bca">BCA</option>
+                                <option value="mca">MCA</option>
+                                <option value="mtech">M.Tech</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="year">Current Year *</label>
+                            <select id="year" name="year" required>
+                                <option value="">Select year</option>
+                                <option value="1">1st Year</option>
+                                <option value="2">2nd Year</option>
+                                <option value="3">3rd Year</option>
+                                <option value="4">4th Year</option>
+                                <option value="graduate">Graduate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">Cloud Experience Level *</label>
+                            <select id="experience" name="experience" required>
+                                <option value="">Select experience level</option>
+                                <option value="beginner">Beginner (No prior experience)</option>
+                                <option value="basic">Basic (Some online courses/tutorials)</option>
+                                <option value="intermediate">Intermediate (Hands-on projects)</option>
+                                <option value="advanced">Advanced (Professional experience)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interests -->
+                <div style="margin-bottom: 40px; padding-bottom: 30px; border-bottom: 1px solid rgba(132, 82, 219, 0.3);">
+                    <h3 style="font-size: 24px; color: #8452DB; margin-bottom: 20px;">Areas of Interest</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="aws-basics" name="interests" value="aws-basics">
+                            <label for="aws-basics" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">AWS Fundamentals</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="devops" name="interests" value="devops">
+                            <label for="devops" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">DevOps & CI/CD</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="security" name="interests" value="security">
+                            <label for="security" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">Cloud Security</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="ml-ai" name="interests" value="ml-ai">
+                            <label for="ml-ai" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">Machine Learning & AI</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="architecture" name="interests" value="architecture">
+                            <label for="architecture" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">Solution Architecture</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="checkbox" id="data" name="interests" value="data">
+                            <label for="data" style="font-size: 14px; color: rgba(255, 255, 255, 0.8); cursor: pointer;">Data Analytics</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Motivation -->
+                <div style="margin-bottom: 30px;">
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to join the AWS Cloud Club? *</label>
+                        <textarea id="motivation" name="motivation" rows="4" required placeholder="Tell us about your motivation and goals..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Join AWS Cloud Club</button>
+            </form>
+        </div>
+    </div>
+
+     <!-- FOOTER WITH SOCIAL ICONS -->
+    <div id="footer">
+    <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+    <div id="f1">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+    </div>
+    <div id="f2">
+        <div class="footer-nav-links">
+            <a href="index.html" class="footer-nav-link">HOME</a>
+            <a href="events.html" class="footer-nav-link">EVENTS</a>
+            <a href="teams.html" class="footer-nav-link">TEAMS</a>
+        </div>
+    </div>
+    <div id="f3">
+        <div class="footer-nav-links">
+            <a href="gallery.html" class="footer-nav-link">GALLERY</a>
+            <a href="contact.html" class="footer-nav-link">CONTACT</a>
+            <a href="join-community.html" class="footer-nav-link">JOIN COMMUNITY</a>
+        </div>
+    </div>
+    <div id="f4">
+        <h4>AWS Cloud Club</h4>
+        <h4>Amity Institute of Technology</h4>
+        <h4>Bengaluru, Karnataka</h4>
+    </div>
+    <div id="f5">
+        <div class="footer-social-icons-new">
+            <a href="https://wa.me/918023456789" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub?igsh=MTV4ajdxZHliZ2ljaw==" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Club - Teams</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <div id="nav">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+        <h4><a href="index.html" class="nav-link">HOME</a></h4>
+        <h4><a href="events.html" class="nav-link">EVENTS</a></h4>
+        <h4><a href="teams.html" class="nav-link active">TEAMS</a></h4>
+        <h4><a href="gallery.html" class="nav-link">GALLERY</a></h4>
+        <h4><a href="contact.html" class="nav-link">CONTACT</a></h4>
+       <h4><a href="join-community.html" class="nav-link">JOIN COMMUNITY</a></h4>
+        
+        <div class="nav-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank" class="social-nav-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://meetup.com/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank" class="social-nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="events.html">EVENTS</a>
+        <a href="teams.html">TEAMS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="join-community.html">JOIN COMMUNITY</a>
+
+        <div class="mobile-social-icons">
+            <a href="https://wa.me/918023456789" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://instagram.com/awscloudclub" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://meetup.com/awscloudclub" target="_blank"><i class="fab fa-meetup"></i> Meetup</a>
+            <a href="https://linkedin.com/company/awscloudclub" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <div class="page-header">
+            <h1>OUR TEAM</h1>
+            <p>Meet the passionate individuals who make AWS Cloud Club a thriving community of cloud enthusiasts.</p>
+        </div>
+        
+        <div class="teams-container">
+            <!-- Leadership Team -->
+            <div class="team-section">
+                <h2>Leadership Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member-avatar">AS</div>
+                        <h3>Arjun Sharma</h3>
+                        <div class="role">Club President</div>
+                        <div class="description">Leading the AWS Cloud Club with vision and passion. Computer Science final year student with AWS Solutions Architect certification.</div>
+                        <div class="contact">📧 president@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">PP</div>
+                        <h3>Priya Patel</h3>
+                        <div class="role">Vice President</div>
+                        <div class="description">Supporting club operations and member engagement. Specializes in cloud security and DevOps practices.</div>
+                        <div class="contact">📧 vp@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">RK</div>
+                        <h3>Rahul Kumar</h3>
+                        <div class="role">Technical Lead</div>
+                        <div class="description">Overseeing technical workshops and hands-on sessions. Expert in AWS infrastructure and cloud architecture.</div>
+                        <div class="contact">📧 tech@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">SG</div>
+                        <h3>Sneha Gupta</h3>
+                        <div class="role">Events Coordinator</div>
+                        <div class="description">Planning and organizing all club events, workshops, and seminars. Ensuring memorable experiences for all members.</div>
+                        <div class="contact">📧 events@awsclub.amity.edu</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Team -->
+            <div class="team-section">
+                <h2>Technical Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member-avatar">AM</div>
+                        <h3>Ankit Mehta</h3>
+                        <div class="role">DevOps Specialist</div>
+                        <div class="description">Focusing on CI/CD pipelines and infrastructure automation. Helps members with AWS CodePipeline and deployment strategies.</div>
+                        <div class="contact">📧 devops@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">NS</div>
+                        <h3>Neha Singh</h3>
+                        <div class="role">Cloud Security Lead</div>
+                        <div class="description">Expert in AWS security services and best practices. Conducts security workshops and vulnerability assessments.</div>
+                        <div class="contact">📧 security@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">VT</div>
+                        <h3>Vikram Thakur</h3>
+                        <div class="role">Data & AI Specialist</div>
+                        <div class="description">Specializes in AWS machine learning services and data analytics. Leads workshops on SageMaker and data processing.</div>
+                        <div class="contact">📧 data@awsclub.amity.edu</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content & Community Team -->
+            <div class="team-section">
+                <h2>Content & Community Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member-avatar">KJ</div>
+                        <h3>Kavya Joshi</h3>
+                        <div class="role">Content Creator</div>
+                        <div class="description">Creating engaging content, tutorials, and documentation. Manages our social media presence and blog posts.</div>
+                        <div class="contact">📧 content@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">RP</div>
+                        <h3>Rohit Pandey</h3>
+                        <div class="role">Community Manager</div>
+                        <div class="description">Building and nurturing our community. Manages Discord server and facilitates peer-to-peer learning.</div>
+                        <div class="contact">📧 community@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">MS</div>
+                        <h3>Meera Sharma</h3>
+                        <div class="role">Workshop Coordinator</div>
+                        <div class="description">Coordinating hands-on workshops and lab sessions. Ensures smooth execution of practical learning experiences.</div>
+                        <div class="contact">📧 workshops@awsclub.amity.edu</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advisory Board -->
+            <div class="team-section">
+                <h2>Faculty Advisors</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-member-avatar">DR</div>
+                        <h3>Dr. Rajesh Kumar</h3>
+                        <div class="role">Faculty Advisor</div>
+                        <div class="description">Professor of Computer Science, providing academic guidance and industry insights to club activities.</div>
+                        <div class="contact">📧 advisor@awsclub.amity.edu</div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="team-member-avatar">PR</div>
+                        <h3>Prof. Sita Rani</h3>
+                        <div class="role">Technical Advisor</div>
+                        <div class="description">Associate Professor with expertise in cloud computing and distributed systems. Guides technical curriculum.</div>
+                        <div class="contact">📧 technical@awsclub.amity.edu</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Join Our Team Section -->
+            <div class="team-section">
+                <h2 style="text-align: center; margin-bottom: 30px;">Want to Join Our Team?</h2>
+                <div style="text-align: center; background: linear-gradient(135deg, rgba(132, 82, 219, 0.1), rgba(0, 0, 0, 0.3)); border: 1px solid rgba(132, 82, 219, 0.3); border-radius: 20px; padding: 40px; max-width: 600px; margin: 0 auto;">
+                    <p style="font-size: 18px; margin-bottom: 20px; color: rgba(255, 255, 255, 0.8);">
+                        We're always looking for passionate students to join our team and contribute to the AWS Cloud Club community.
+                    </p>
+                    <a href="join-community.html" class="register-btn" style="display: inline-block; text-decoration: none; color: #fff;">
+                        Join Our Community
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+      <!-- FOOTER WITH SOCIAL ICONS -->
+    <div id="footer">
+    <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="">
+    <div id="f1">
+        <img src="images/cloud club logo.jpg" alt="AWS Cloud Club Logo">
+    </div>
+    <div id="f2">
+        <div class="footer-nav-links">
+            <a href="index.html" class="footer-nav-link">HOME</a>
+            <a href="events.html" class="footer-nav-link">EVENTS</a>
+            <a href="teams.html" class="footer-nav-link">TEAMS</a>
+        </div>
+    </div>
+    <div id="f3">
+        <div class="footer-nav-links">
+            <a href="gallery.html" class="footer-nav-link">GALLERY</a>
+            <a href="contact.html" class="footer-nav-link">CONTACT</a>
+            <a href="join-community.html" class="footer-nav-link">JOIN COMMUNITY</a>
+        </div>
+    </div>
+    <div id="f4">
+        <h4>AWS Cloud Club</h4>
+        <h4>Amity Institute of Technology</h4>
+        <h4>Bengaluru, Karnataka</h4>
+    </div>
+    <div id="f5">
+        <div class="footer-social-icons-new">
+            <a href="https://wa.me/918023456789" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/awscc_aub?igsh=MTV4ajdxZHliZ2ljaw==" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.meetup.com/aws-cloud-club-at-amity-university-bengaluru" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-meetup"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/awscc-aub" target="_blank" class="footer-social-icon-new">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
